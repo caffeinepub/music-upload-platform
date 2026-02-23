@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Music upload platform where artists worldwide can upload and share their music, with artist profiles, music upload with metadata, and browsable music library",
+  "architectural_notes": [
+    "Music upload platform with artist profiles and content management",
+    "Support for music file uploads with metadata (title, genre, description)",
+    "Browsable gallery/list interface for discovering music",
+    "Multi-artist system with profile and upload management"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Hero background image with musical instruments and diverse cultural elements in warm tones (hero-music.dim_1920x1080.png)\n- Placeholder profile image icon for artists without uploaded photos (profile-placeholder.dim_200x200.png)\n- Music note icon for upload button or empty state (music-note-icon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-an-artist-profile-creation-form-that-allows-users-to-enter-artist-name-bio-and-upload-a-profile-image",
+      "title": "Create an artist profile creation form that allows users to enter artist name, bio, and upload a profile image",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-music-upload-form-that-allows-artists-to-select-an-audio-file-and-enter-title-genre-and-description-metadata",
+      "title": "Create a music upload form that allows artists to select an audio file and enter title, genre, and description metadata",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-browsable-music-gallery-or-list-view-that-displays-all-uploaded-music-tracks-with-their-metadata-artist-information-and-playback-controls",
+      "title": "Create a browsable music gallery or list view that displays all uploaded music tracks with their metadata, artist information, and playback controls",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-upload-management-features-that-allow-artists-to-view-their-own-uploaded-tracks-and-delete-tracks-they-have-uploaded",
+      "title": "Implement upload management features that allow artists to view their own uploaded tracks and delete tracks they have uploaded",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-filtering-capability-to-browse-music-by-specific-artists-showing-all-tracks-from-a-selected-artist",
+      "title": "Add filtering capability to browse music by specific artists, showing all tracks from a selected artist",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-with-warm-music-focused-aesthetics-using-earth-tones-and-vibrant-accents-oranges-deep-reds-golds-that-evokes-creativity-and-global-cultural-diversity-with-clean-typography-and-card-based-layouts-for-music-tracks-and-artist-profiles",
+      "title": "Design a cohesive visual theme with warm, music-focused aesthetics using earth tones and vibrant accents (oranges, deep reds, golds) that evokes creativity and global cultural diversity, with clean typography and card-based layouts for music tracks and artist profiles",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Artist profile creation and management",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Music file upload with metadata (title, genre, description)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Browsable music gallery/list display",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Upload management features",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "View music from different artists",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend data model for Artist profiles that stores artist name, bio, profile image URL, and creation timestamp",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create a backend data model for Music tracks that stores title, genre, description, artist ID reference, audio file URL, upload timestamp, and file metadata",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Implement backend methods for creating artist profiles, uploading music tracks with metadata, retrieving all tracks, retrieving tracks by artist, and deleting tracks",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Music Upload Platform",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

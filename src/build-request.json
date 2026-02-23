@@ -1,0 +1,200 @@
+{
+  "kind": "build_request",
+  "title": "Build music upload platform with artist profiles and browsable library",
+  "projectName": "Global Music Share",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model for Artist profiles that stores artist name, bio, profile image URL, and creation timestamp",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "artists from around the world can upload and share their music",
+          "allow artists to create profiles"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Artist data structure includes name, bio, profile image URL, and timestamp fields",
+        "Artists can be created and retrieved from the backend",
+        "Each artist has a unique identifier"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a backend data model for Music tracks that stores title, genre, description, artist ID reference, audio file URL, upload timestamp, and file metadata",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "upload music files with metadata (title, genre, description)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Music track data structure includes title, genre, description, artist reference, audio file URL, and timestamp",
+        "Tracks are associated with specific artists",
+        "Music metadata is stored and retrievable"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement backend methods for creating artist profiles, uploading music tracks with metadata, retrieving all tracks, retrieving tracks by artist, and deleting tracks",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create profiles",
+          "upload music files with metadata",
+          "managing uploads",
+          "viewing music from different artists"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend provides method to create new artist profiles",
+        "Backend provides method to upload music with title, genre, and description",
+        "Backend provides method to retrieve all music tracks",
+        "Backend provides method to filter tracks by specific artist",
+        "Backend provides method to delete tracks for upload management"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an artist profile creation form that allows users to enter artist name, bio, and upload a profile image",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "allow artists to create profiles"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes fields for artist name and bio",
+        "Form includes image upload capability for profile picture",
+        "Form submits data to backend to create artist profile",
+        "Success confirmation displayed after profile creation"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a music upload form that allows artists to select an audio file and enter title, genre, and description metadata",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "upload music files with metadata (title, genre, description)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes audio file input for music file upload",
+        "Form includes text inputs for title, genre, and description",
+        "Form submits music file and metadata to backend",
+        "Upload progress or success feedback is displayed"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a browsable music gallery or list view that displays all uploaded music tracks with their metadata, artist information, and playback controls",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "display uploaded music in a browsable gallery or list",
+          "viewing music from different artists"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery displays all music tracks with title, genre, description, and artist name",
+        "Each track includes an audio player for playback",
+        "Gallery supports browsing through multiple tracks",
+        "Artist profile images are displayed alongside tracks"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement upload management features that allow artists to view their own uploaded tracks and delete tracks they have uploaded",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Include features for managing uploads"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Artists can view a filtered list of their own uploads",
+        "Delete button is available for each track owned by the artist",
+        "Confirmation dialog appears before deleting a track",
+        "Track is removed from both frontend display and backend storage after deletion"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add filtering capability to browse music by specific artists, showing all tracks from a selected artist",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "viewing music from different artists"
+        ]
+      },
+      "acceptanceCriteria": [
+        "UI provides artist selection or filtering mechanism",
+        "When an artist is selected, only their tracks are displayed",
+        "Users can return to viewing all tracks from all artists"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Design a cohesive visual theme with warm, music-focused aesthetics using earth tones and vibrant accents (oranges, deep reds, golds) that evokes creativity and global cultural diversity, with clean typography and card-based layouts for music tracks and artist profiles",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses warm earth tones with vibrant accent colors",
+        "Typography is clean and readable, appropriate for music content",
+        "Layout uses card-based design for displaying tracks and profiles",
+        "Overall design conveys creativity and cultural diversity"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use single-actor Motoko backend architecture with all logic in main.mo",
+    "Frontend must use React with TypeScript, Tailwind CSS, and React Query",
+    "Do not modify immutable frontend paths including useInternetIdentity hooks and UI components"
+  ],
+  "nonGoals": [
+    "Real-time music streaming functionality",
+    "Social features like comments or likes",
+    "Music recommendation algorithms",
+    "Audio editing or processing capabilities",
+    "Integration with external music services or APIs",
+    "Advanced search with filters beyond artist selection"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero background image with musical instruments and diverse cultural elements in warm tones (hero-music.dim_1920x1080.png)",
+      "Placeholder profile image icon for artists without uploaded photos (profile-placeholder.dim_200x200.png)",
+      "Music note icon for upload button or empty state (music-note-icon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

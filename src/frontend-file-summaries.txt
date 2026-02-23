@@ -1,0 +1,17 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for browsing music, creating artists, uploading tracks, and managing uploads, wrapped with ThemeProvider and Toaster.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including fetching tracks, artists, creating artists, uploading tracks, and deleting tracks with proper cache invalidation.",
+  "frontend/src/components/Layout.tsx": "Application layout component with sticky header navigation, logo, route links, and footer with attribution to caffeine.ai.",
+  "frontend/src/components/CreateArtistForm.tsx": "Form component for creating artist profiles with name, bio, and profile image upload using ExternalBlob with upload progress tracking.",
+  "frontend/src/components/UploadTrackForm.tsx": "Form component for uploading music tracks with audio file selection, metadata inputs (title, genre, description), artist selection, and upload progress display.",
+  "frontend/src/components/TrackCard.tsx": "Card component displaying individual track information including title, artist, genre, description, profile image, and HTML5 audio player using ExternalBlob direct URLs.",
+  "frontend/src/components/MusicGallery.tsx": "Gallery component that displays all tracks in a responsive grid layout with artist filtering capability and loading states.",
+  "frontend/src/components/ArtistFilter.tsx": "Dropdown filter component for selecting artists to filter tracks, with clear filter button and \"All Artists\" option.",
+  "frontend/src/components/ManageTracksView.tsx": "Component for managing artist tracks with delete functionality and confirmation dialog using AlertDialog.",
+  "frontend/src/pages/BrowseMusicPage.tsx": "Landing page with hero section using generated background image and MusicGallery component for browsing all music tracks.",
+  "frontend/src/pages/CreateArtistPage.tsx": "Page for creating new artist profiles with heading and CreateArtistForm component.",
+  "frontend/src/pages/UploadMusicPage.tsx": "Page for uploading music tracks with heading and UploadTrackForm component.",
+  "frontend/src/pages/ManageUploadsPage.tsx": "Page for managing uploaded tracks with artist selection dropdown and ManageTracksView component.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using warm earth tones (browns, tans, ambers) and vibrant accents (oranges, reds) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with warm color palette, custom font families (Inter, Poppins), and warm shadow utilities."
+}
